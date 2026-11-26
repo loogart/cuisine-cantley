@@ -20,6 +20,8 @@ The privacy page is adapted copy, not a verbatim reproduction of the old policy.
 The existing logo and taupe/white/charcoal palette are preserved. The original project files are retained locally. The refreshed gallery versions and their prompts are recorded in image-edits/. The before/after comparisons are generated designs, not client renovations. Public photo captions have been removed as requested.
 
 Direct form sending is prepared but not activated; see CONTACT-SETUP.txt.
-No commit, push or deployment has been made.
+Development repository: https://github.com/loogart/cuisine-cantley
+Client preview: https://loogart.github.io/cuisine-cantley/
+Pushes to main publish the development preview through GitHub Actions. The production domain is managed separately.
 
 Validation: all local links/assets and one primary heading per page checked across 16 pages; five simulated contact transport tests passed; desktop, 390px mobile and 768px tablet layouts checked; language links, privacy navigation, project filter and full-image viewer checked.

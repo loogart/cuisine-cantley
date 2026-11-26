@@ -13,4 +13,6 @@ Les fichiers sources sont conservés dans dist/assets/projects/; les versions re
 
 Le formulaire ouvre actuellement un courriel prérempli à info@cuisinecantley.ca; le visiteur doit l’envoyer dans son application courriel. L’envoi automatique sans PHP est préparé mais nécessite un point de réception Formspree. Voir CONTACT-SETUP.txt.
 
-Aucun déploiement, push ni commit. Site en ligne inchangé.
+Dépôt GitHub : https://github.com/loogart/cuisine-cantley
+Aperçu client : https://loogart.github.io/cuisine-cantley/
+Les envois vers main publient l’aperçu automatiquement. Le domaine de production reste géré séparément.

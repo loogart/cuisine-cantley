@@ -1,5 +1,9 @@
 # Cuisine Cantley
 
+Repository: https://github.com/loogart/cuisine-cantley
+
+Client preview: https://loogart.github.io/cuisine-cantley/
+
 Bilingual client website preview, with a portfolio, lookbook and interactive before/after sliders.
 
 ## Preview locally
