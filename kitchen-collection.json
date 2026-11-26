@@ -1,0 +1,82 @@
+[
+  {
+    "key": "light-modern",
+    "title": "Blanc, simplement",
+    "titleEn": "White, beautifully simple",
+    "styles": "light",
+    "materials": "Blanc mat · Quartz · Lignes épurées",
+    "materialsEn": "Matte white · Quartz · Clean lines"
+  },
+  {
+    "key": "black-graphic",
+    "title": "Noir graphique",
+    "titleEn": "Graphic black",
+    "styles": "dark",
+    "materials": "Noir mat · Quartz gris · Acier",
+    "materialsEn": "Matte black · Grey quartz · Steel"
+  },
+  {
+    "key": "oak-nordic",
+    "title": "Chêne au naturel",
+    "titleEn": "Naturally oak",
+    "styles": "light wood",
+    "materials": "Chêne clair · Blanc · Poignées discrètes",
+    "materialsEn": "Light oak · White · Discreet handles"
+  },
+  {
+    "key": "walnut-warm",
+    "title": "Noyer contemporain",
+    "titleEn": "Contemporary walnut",
+    "styles": "dark wood",
+    "materials": "Noyer · Quartz crème · Inox brossé",
+    "materialsEn": "Walnut · Cream quartz · Brushed steel"
+  },
+  {
+    "key": "sage-fresh",
+    "title": "Une touche de sauge",
+    "titleEn": "A touch of sage",
+    "styles": "color light",
+    "materials": "Vert sauge · Chêne · Céramique",
+    "materialsEn": "Sage green · Oak · Ceramic tile"
+  },
+  {
+    "key": "evening-dark",
+    "title": "L’élégance du soir",
+    "titleEn": "Evening elegance",
+    "styles": "dark wood",
+    "materials": "Anthracite · Chêne fumé · Éclairage intégré",
+    "materialsEn": "Anthracite · Smoked oak · Integrated lighting"
+  },
+  {
+    "key": "compact-city",
+    "title": "Petit espace, grandes idées",
+    "titleEn": "Small space, big ideas",
+    "styles": "compact light",
+    "materials": "Grège · Bois clair · Rangement toute hauteur",
+    "materialsEn": "Greige · Light wood · Full-height storage"
+  },
+  {
+    "key": "navy-social",
+    "title": "Bleu, en bonne compagnie",
+    "titleEn": "Good company in blue",
+    "styles": "color dark",
+    "materials": "Bleu profond · Blanc · Bois naturel",
+    "materialsEn": "Deep blue · White · Natural wood"
+  },
+  {
+    "key": "coin-cafe",
+    "title": "Le café a sa place",
+    "titleEn": "A place for coffee",
+    "styles": "detail wood dark",
+    "materials": "Niche café · Éclairage intégré · Rangement dédié",
+    "materialsEn": "Coffee nook · Integrated light · Dedicated storage"
+  },
+  {
+    "key": "bath",
+    "title": "Un rituel de calme",
+    "titleEn": "A ritual of calm",
+    "styles": "bath",
+    "materials": "Salle de bain · Chêne cannelé · Pierre crème",
+    "materialsEn": "Bathroom · Fluted oak · Cream stone"
+  }
+]

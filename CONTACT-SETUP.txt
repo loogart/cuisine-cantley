@@ -1,0 +1,30 @@
+CONTACT FORM — NO PHP
+
+The same form works on the home and contact pages, in French and English.
+Required: name, email, project type, message, acknowledgment of the privacy policy.
+Optional: phone and city.
+Every named field is included in the submission.
+
+TO ACTIVATE DIRECT SENDING
+1. Create a form in your Formspree account and verify the receiving email.
+2. Copy its public endpoint, such as https://formspree.io/f/yourformid.
+3. In dist/config.js, paste that endpoint into formEndpoint between the quotes.
+4. Keep the form service’s spam protections enabled. Configure its allowed domain and server-side validation where supported by your plan. Test delivery, spam handling and any CAPTCHA challenge with your real endpoint before launch.
+5. Submit a test inquiry and verify it arrives in the intended inbox and in the service dashboard.
+
+TO CHANGE WHO RECEIVES THE EMAIL
+Open Formspree → your form → Workflow → Email settings.
+Choose a verified linked email address. No website edit is needed for recipient changes.
+Official guide:
+https://help.formspree.io/articles/form-and-project-settings/changing-a-form-email-address
+
+The endpoint is a public form ID, not an API key. Never put an email password, secret API key or private service token in config.js.
+contactEmail in config.js controls the fallback email draft. The public company contact information is currently info@cuisinecantley.ca throughout the site.
+
+CURRENT STATE
+formEndpoint is empty. Direct sending is not active. The form opens a complete email draft and says so.
+An empty or invalid endpoint cannot send a network request.
+No real test inquiry has been sent. Transport tests use simulated responses only.
+
+TECHNICAL BEHAVIOUR
+Built-in field checks and maximum lengths; hidden _gotcha field; duplicate-submit lock; 20-second timeout; no credential cookies; no automatic retries; success only after a positive service response; entries stay in the form after a failed or unconfirmed request. Honeypot and browser validation do not replace the service’s server-side anti-spam and validation.

@@ -1,0 +1,8 @@
+# Local exports and intermediate files
+*.zip
+.DS_Store
+__pycache__/
+.env
+.env.*
+!.env.example
+image-edits/

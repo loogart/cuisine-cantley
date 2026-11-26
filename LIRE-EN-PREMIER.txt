@@ -1,0 +1,16 @@
+CUISINE CANTLEY — REFONTE COMPLÈTE
+
+Prévisualisation locale : http://127.0.0.1:4280/
+Pages françaises dans dist/; pages anglaises dans dist/en/.
+
+Lookbook décalé avec filtres par ambiance et visionneuse.
+Réalisations : 48 photos sources retravaillées par IA et huit images récentes sélectionnées. Grille régulière : trois colonnes sur bureau, deux sur tablette, une sur téléphone. Filtres par catégorie et visionneuse grand format.
+Deux curseurs avant-après utilisables à la souris, au tactile et au clavier.
+Pages savoir-faire, contact, confidentialité, remerciement et erreur 404 adaptées au nouveau style.
+Logos officiels haute résolution dans l’en-tête et le pied de page.
+
+Les fichiers sources sont conservés dans dist/assets/projects/; les versions retravaillées sont dans dist/assets/projects-enhanced/. Le dossier image-edits/ conserve les instructions et la provenance des nouvelles versions. Les comparaisons avant-après sont des designs générés, pas des rénovations réalisées chez des clients.
+
+Le formulaire ouvre actuellement un courriel prérempli à info@cuisinecantley.ca; le visiteur doit l’envoyer dans son application courriel. L’envoi automatique sans PHP est préparé mais nécessite un point de réception Formspree. Voir CONTACT-SETUP.txt.
+
+Aucun déploiement, push ni commit. Site en ligne inchangé.

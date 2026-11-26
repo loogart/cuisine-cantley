@@ -1,0 +1,25 @@
+CUISINE CANTLEY — COMPLETE LOCAL REBUILD
+
+French:
+index.html — Home
+services.html — Design, materials, hand fabrication and installation
+lookbook.html — Generated inspirations and two interactive concept comparisons
+portfolio.html — 48 AI-refreshed project photographs plus eight selected new images, in a responsive three-column grid with category filters
+contact.html — Project form, contact details and directions link
+vie-privee.html — Privacy page adapted to the new form and site behaviour
+merci.html — Supporting contact information page (does not falsely confirm an unsent inquiry)
+404.html — Missing-page design
+
+English equivalents are in en/. The privacy page is en/privacy-policy.html; the supporting contact page is en/thank-you.html.
+Language links lead to the corresponding page in the other language. All assets are local.
+
+The old contact.php URLs map to contact.html in _redirects for hosts that support that file; other hosts need equivalent redirect rules. No PHP is required.
+
+The privacy page is adapted copy, not a verbatim reproduction of the old policy. The named contact is retained from the official site. Confirm the company’s actual retention, service-provider arrangements and privacy contact before publication; no legal compliance certification is implied.
+
+The existing logo and taupe/white/charcoal palette are preserved. The original project files are retained locally. The refreshed gallery versions and their prompts are recorded in image-edits/. The before/after comparisons are generated designs, not client renovations. Public photo captions have been removed as requested.
+
+Direct form sending is prepared but not activated; see CONTACT-SETUP.txt.
+No commit, push or deployment has been made.
+
+Validation: all local links/assets and one primary heading per page checked across 16 pages; five simulated contact transport tests passed; desktop, 390px mobile and 768px tablet layouts checked; language links, privacy navigation, project filter and full-image viewer checked.
