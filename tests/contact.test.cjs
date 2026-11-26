@@ -17,3 +17,10 @@ test('server rejection, malformed success and rate limiting are not reported as 
 test('network failures remain failures',async()=>{
  await assert.rejects(send(new FormData(),'https://formspree.io/f/testform',async()=>{throw Error('offline')}),/offline/);
 });
+test('custom JavaScript endpoint receives JSON and still requires confirmed success',async()=>{
+ assert.equal(validEndpoint('https://contact.example.com/api/contact'),true);
+ for(const value of ['http://contact.example.com/api/contact','https://contact.example.com/api/contact?to=other','https://contact.example.com/api/contact#fragment','https://user:pass@contact.example.com/api/contact'])assert.equal(validEndpoint(value),false);
+ const data=new FormData();data.set('name','Test visitor');data.set('consent','acknowledged');let request;
+ await send(data,'https://contact.example.com/api/contact',async(url,options)=>{request={url,...options};return{ok:true,status:200,json:async()=>({ok:true})}});
+ assert.equal(request.headers['Content-Type'],'application/json');assert.equal(JSON.parse(request.body).name,'Test visitor');assert.equal(request.credentials,'omit');
+});

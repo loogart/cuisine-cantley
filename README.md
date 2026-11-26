@@ -21,14 +21,14 @@ Homepage content lives in `source/home.html`. Other pages and shared navigation 
 ```sh
 python3 build.py
 python3 tests/check-pages.py
-node --test tests/contact.test.cjs
+node --test tests/contact.test.cjs service/contact.test.mjs
 ```
 
 Commit the generated `dist/` files with source changes. Pushing to `main` runs validation and publishes `dist/` to GitHub Pages. Enable **GitHub Actions** as the publishing source under repository Settings → Pages.
 
 ## Contact form
 
-The form currently prepares an email draft addressed to **info@cuisinecantley.ca**. Visitors must send it in their email application. Automatic delivery is not enabled. See `CONTACT-SETUP.txt` for connecting Formspree without PHP or private credentials in browser code.
+Custom JavaScript backend: see `service/README.md`. It validates requests and uses Resend for email delivery, with the recipient controlled by a private server setting. It is implemented and tested but not deployed or activated. No real delivery test has been completed. The website currently opens a draft to **hey@loogart.com** for temporary testing.
 
 ## Images
 

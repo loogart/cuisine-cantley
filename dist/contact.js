@@ -3,13 +3,14 @@
  'use strict';
  function validEndpoint(value){
   if(typeof value!=='string'||!value)return false;
-  try{const u=new URL(value);return u.protocol==='https:'&&u.hostname==='formspree.io'&&u.port===''&&!u.username&&!u.password&&/^\/f\/[a-zA-Z0-9]+$/.test(u.pathname)&&!u.search&&!u.hash;}catch{return false;}
+  try{const u=new URL(value);return u.protocol==='https:'&&u.port===''&&!u.username&&!u.password&&!u.search&&!u.hash&&((u.hostname==='formspree.io'&&/^\/f\/[a-zA-Z0-9]+$/.test(u.pathname))||u.pathname==='/api/contact');}catch{return false;}
  }
  async function send(data,endpoint,fetcher=fetch){
   if(!validEndpoint(endpoint))throw new Error('configuration');
   const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),20000);
   try{
-   const response=await fetcher(endpoint,{method:'POST',body:data,headers:{Accept:'application/json'},credentials:'omit',signal:controller.signal});
+   const custom=new URL(endpoint).pathname==='/api/contact';
+   const response=await fetcher(endpoint,{method:'POST',body:custom?JSON.stringify(Object.fromEntries(data)):data,headers:{Accept:'application/json',...(custom?{'Content-Type':'application/json'}:{})},credentials:'omit',signal:controller.signal});
    const result=await response.json().catch(()=>null);
    if(!response.ok||result?.ok!==true)throw new Error(response.status===429?'limit':'delivery');
    return true;
@@ -25,7 +26,7 @@
  const configured=validEndpoint(config.formEndpoint);let pending=false;
  const text={send:en?'Send my request':'Envoyer ma demande',draft:en?'Prepare my email':'Préparer mon courriel',sending:en?'Sending…':'Envoi en cours…',success:en?'Thank you. Your request has been received.':'Merci. Votre demande a bien été reçue.',error:en?'Your request could not be confirmed. Your details are still here. Please try again or email us directly.':'L’envoi n’a pas pu être confirmé. Vos renseignements sont conservés dans le formulaire. Réessayez ou écrivez-nous directement.',limit:en?'Too many requests. Please wait before trying again, or email us directly.':'Trop de demandes. Patientez avant de réessayer ou écrivez-nous directement.'};
  button.disabled=false;button.textContent=configured?text.send:text.draft;
- note.textContent=configured?(en?'Your details will be sent through Formspree to answer your request.':'Vos renseignements seront transmis par Formspree pour répondre à votre demande.'):(en?'This opens your email app with all your project details. Nothing is sent automatically.':'Votre application courriel s’ouvrira avec tous les détails de votre projet. Rien n’est envoyé automatiquement.');
+ note.textContent=configured?(en?'Your project details will be sent securely to answer your request.':'Vos renseignements seront transmis de façon sécurisée pour répondre à votre demande.'):(en?'This opens your email app with all your project details. Nothing is sent automatically.':'Votre application courriel s’ouvrira avec tous les détails de votre projet. Rien n’est envoyé automatiquement.');
  form.addEventListener('submit',async event=>{
   event.preventDefault();if(pending||!form.reportValidity())return;
   const data=new FormData(form);

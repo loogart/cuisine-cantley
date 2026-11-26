@@ -27,7 +27,7 @@ jobs:
       - name: Validate pages and contact handling
         run: |
           python3 tests/check-pages.py
-          node --test tests/contact.test.cjs
+          node --test tests/contact.test.cjs service/contact.test.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
