@@ -1,8 +1,6 @@
-// Public URL of the deployed JavaScript backend, ending in /api/contact.
-// Keep empty until the backend is hosted and real delivery has been tested.
-// The receiving email for automatic delivery is CONTACT_TO on the SERVER.
-// Never put a private email API key here.
+// Public Formspree endpoint. Change the recipient in the Formspree dashboard.
+// Never put private email-service credentials in this file.
 window.CANTLEY_CONFIG = Object.freeze({
-  formEndpoint: '',
+  formEndpoint: 'https://formspree.io/f/xeagdnlk',
   contactEmail: 'hey@loogart.com'
 });

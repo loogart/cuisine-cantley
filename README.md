@@ -28,7 +28,9 @@ Commit the generated `dist/` files with source changes. Pushing to `main` runs v
 
 ## Contact form
 
-Custom JavaScript backend: see `service/README.md`. It validates requests and uses Resend for email delivery, with the recipient controlled by a private server setting. It is implemented and tested but not deployed or activated. No real delivery test has been completed. The website currently opens a draft to **hey@loogart.com** for temporary testing.
+The French and English contact forms submit to `https://formspree.io/f/xeagdnlk`, configured in `dist/config.js`. The recipient is controlled in the Formspree dashboard, not by `contactEmail` (which is only the fallback draft address). Keep the temporary test recipient set to **hey@loogart.com** in Formspree. All project fields and consent are included; browser validation, a honeypot, duplicate-submit protection and error handling are enabled.
+
+The alternate backend in `service/` is retained for future use and is not used by this preview.
 
 ## Images
 
